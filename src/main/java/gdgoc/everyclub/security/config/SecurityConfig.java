@@ -44,6 +44,7 @@ public class SecurityConfig {
                                 "/swagger-ui/**",
                                 "/v3/api-docs/**",
                                 "/openapi.json",
+                                "/openapi.json/**",
                                 "/health"
                         ).permitAll()
                         .anyRequest().authenticated()
